@@ -1,3 +1,4 @@
 hello git
 lzw
 new line for homework
+add line 3
